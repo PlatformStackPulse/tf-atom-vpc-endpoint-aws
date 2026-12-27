@@ -80,7 +80,7 @@ See [TEMPLATE_GUIDE.md](TEMPLATE_GUIDE.md) for detailed instructions.
 
 ```hcl
 module "ssm_endpoint" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-vpc-endpoint-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-vpc-endpoint-aws.git?ref=v1.1.2"
 
   namespace = "eg"
   stage     = "prod"
@@ -105,7 +105,7 @@ module "ssm_endpoint" {
 
 ```hcl
 module "s3_endpoint" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-vpc-endpoint-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-vpc-endpoint-aws.git?ref=v1.1.2"
 
   namespace = "eg"
   stage     = "prod"
